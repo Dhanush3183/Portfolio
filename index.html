@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paidi Dhanush | AI &amp; Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Explore the portfolio of Paidi Dhanush, a Computer Science undergraduate specializing in AI-Driven Language Technologies, Artificial Intelligence, Full-Stack Development, and modern software applications.">
+  <meta name="author" content="Paidi Dhanush">
+  <meta name="theme-color" content="#F8F6F1">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paidi Dhanush | AI &amp; Full-Stack Developer Portfolio">
+  <meta property="og:description" content="Computer Science undergraduate specializing in AI-Driven Language Technologies, Artificial Intelligence, Agentic AI, Full-Stack Development, and modern web applications.">
+  <meta property="og:image" content="assets/photo.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paidi Dhanush | AI &amp; Full-Stack Developer Portfolio">
+  <meta name="twitter:description" content="AI &amp; Full-Stack Developer portfolio showcasing projects across Artificial Intelligence, Machine Learning, Full-Stack Development, Android, and Interactive 3D.">
+
+  <!-- Inline SVG monogram favicon (no external asset needed) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2328362E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23F8F6F1'%3EPD%3Ctspan fill='%23C96F52'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Reusable SVG symbol library (consistent stroke icons, zero external dependencies) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14"/>
+        <path d="m13 6 6 6-6 6"/>
+      </symbol>
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 17 17 7"/>
+        <path d="M8 7h9v9"/>
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 19V5"/>
+        <path d="m6 11 6-6 6 6"/>
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+        <path d="M9 18c-4.51 2-5-2-7-2"/>
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect width="4" height="12" x="2" y="9"/>
+        <circle cx="4" cy="4" r="2"/>
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2.5"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </symbol>
+      <symbol id="icon-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+        <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/>
+      </symbol>
+      <symbol id="icon-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="6"/>
+        <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="18" height="18" x="3" y="4" rx="2"/>
+        <path d="M16 2v4M8 2v4M3 10h18"/>
+      </symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.9 5.8L20 10.7l-6.1 1.9L12 18.5l-1.9-5.9L4 10.7l6.1-1.9L12 3z"/>
+        <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/>
+      </symbol>
+      <symbol id="icon-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m12 2 10 5-10 5L2 7l10-5z"/>
+        <path d="m2 17 10 5 10-5"/>
+        <path d="m2 12 10 5 10-5"/>
+      </symbol>
+      <symbol id="icon-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+      </symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="16 18 22 12 16 6"/>
+        <polyline points="8 6 2 12 8 18"/>
+      </symbol>
+      <symbol id="icon-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="18" height="18" x="3" y="3" rx="2"/>
+        <path d="M3 9h18M9 21V9"/>
+      </symbol>
+      <symbol id="icon-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="8" x="2" y="2" rx="2"/>
+        <rect width="20" height="8" x="2" y="14" rx="2"/>
+        <path d="M6 6h.01M6 18h.01"/>
+      </symbol>
+      <symbol id="icon-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="6" width="12" height="12" rx="2"/>
+        <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+      </symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+        <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+      </symbol>
+      <symbol id="icon-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="18" cy="18" r="3"/>
+        <circle cx="6" cy="6" r="3"/>
+        <path d="M6 9v12M18 15V9a3 3 0 0 0-3-3h-3"/>
+      </symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+      </symbol>
+      <symbol id="icon-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="14" x="2" y="7" rx="2"/>
+        <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+        <path d="M2 13h20"/>
+      </symbol>
+      <symbol id="icon-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2 4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z"/>
+        <path d="m9 12 2 2 4-4"/>
+      </symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <path d="M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9z"/>
+      </symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+      </symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="14" height="14" x="8" y="8" rx="2"/>
+        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"/>
+      </symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="18" height="11" x="3" y="11" rx="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </symbol>
+      <symbol id="icon-gamepad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/>
+        <rect width="20" height="12" x="2" y="6" rx="6"/>
+      </symbol>
+      <symbol id="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12h14"/>
+      </symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Paidi Dhanush — Return to top">
+        <span class="brand-text">PD</span><span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="mobile-nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-orb hero-orb-warm"></div>
+        <div class="hero-orb hero-orb-apricot"></div>
+        <div class="hero-orb hero-orb-sage"></div>
+        <div class="hero-grid-pattern"></div>
+        <span class="float-shape shape-ring shape-h1"></span>
+        <span class="float-shape shape-diamond shape-h2"></span>
+        <span class="float-shape shape-dot shape-h3"></span>
+        <span class="float-shape shape-pill shape-h4"></span>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow hero-stagger" style="--stagger: 0;">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            HELLO, I'M
+          </p>
+
+          <h1 id="hero-heading" class="hero-name hero-stagger" style="--stagger: 1;">
+            Paidi Dhanush
+          </h1>
+
+          <p class="hero-role hero-stagger" style="--stagger: 2;">
+            <span class="role-primary">AI &amp; Full-Stack Developer</span>
+            <span class="role-sep" aria-hidden="true">|</span>
+            <span class="role-secondary">Computer Science Undergraduate</span>
+          </p>
+
+          <div class="hero-bio hero-stagger" style="--stagger: 3;">
+            <p>
+              I'm a Computer Science undergraduate specializing in AI-Driven Language Technologies, passionate about building intelligent applications, modern web experiences, and practical AI-powered solutions.
+            </p>
+            <p>
+              With a foundation in Python, Java, web development, and AI technologies, I enjoy transforming ideas into useful software through thoughtful engineering, continuous learning, and experimentation.
+            </p>
+          </div>
+
+          <ul class="hero-meta hero-stagger" style="--stagger: 4;" aria-label="Quick profile highlights">
+            <li class="meta-item">
+              <svg class="icon" aria-hidden="true"><use href="#icon-map-pin"></use></svg>
+              <span>Hyderabad, Telangana, India</span>
+            </li>
+            <li class="meta-item">
+              <svg class="icon" aria-hidden="true"><use href="#icon-graduation"></use></svg>
+              <span>B.Tech in Computer Science</span>
+            </li>
+            <li class="meta-item meta-item-accent">
+              <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
+              <span>GPA: 9.6</span>
+            </li>
+            <li class="meta-item">
+              <svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg>
+              <span>May 2028</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions hero-stagger" style="--stagger: 5;">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore My Projects</span>
+              <svg class="icon icon-shift-right" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              <span>Get In Touch</span>
+            </a>
+            <div class="hero-social-buttons">
+              <a
+                href="https://github.com/Dhanush3183"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                aria-label="Visit Paidi Dhanush on GitHub (opens in new tab)"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/dhanush-paidi-a587a6366/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                aria-label="Visit Paidi Dhanush on LinkedIn (opens in new tab)"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-stagger" style="--stagger: 2;">
+          <div class="portrait-stage">
+            <div class="portrait-halo" aria-hidden="true"></div>
+            <div class="portrait-offset-card" aria-hidden="true"></div>
+            <div class="portrait-accent-ring" aria-hidden="true"></div>
+
+            <div class="portrait-frame" id="portrait-frame">
+              <img
+                src="assets/photo.jpg"
+                alt="Portrait photograph of Paidi Dhanush"
+                class="portrait-img"
+                id="hero-photo"
+                decoding="async"
+                fetchpriority="high"
+              >
+              <div class="portrait-fallback" id="portrait-fallback" aria-hidden="true">
+                <div class="fallback-monogram">PD<span class="fallback-dot">.</span></div>
+                <span class="fallback-name">Paidi Dhanush</span>
+                <span class="fallback-sub">AI &amp; Full-Stack Developer</span>
+              </div>
+            </div>
+
+            <div class="portrait-chip portrait-chip-bottom" aria-hidden="true">
+              <span class="chip-value">9.6</span>
+              <span class="chip-divider"></span>
+              <span class="chip-label">B.Tech GPA · May 2028</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section section-projects projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-ambient ambient-projects" aria-hidden="true">
+        <span class="amb-blob amb-blob-a"></span>
+        <span class="amb-blob amb-blob-b"></span>
+        <span class="amb-blob amb-blob-c"></span>
+        <span class="float-shape shape-ring shape-p1"></span>
+        <span class="float-shape shape-dot shape-p2"></span>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">MY WORK</p>
+          <h2 id="projects-heading" class="section-title">Projects That Bring Ideas to Life</h2>
+          <p class="section-intro">
+            Here is a collection of projects I've built across Artificial Intelligence, Machine Learning, Full-Stack Development, Android Applications, Interactive Experiences, and Developer Tools. Each project reflects my interest in solving practical problems through technology and continuous experimentation.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+            <span>All Projects</span>
+            <span class="filter-count">9</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">
+            <span>AI &amp; Machine Learning</span>
+            <span class="filter-count">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="full-stack" aria-pressed="false">
+            <span>Full-Stack Development</span>
+            <span class="filter-count">2</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="web-apps" aria-pressed="false">
+            <span>Web Applications</span>
+            <span class="filter-count">5</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="android" aria-pressed="false">
+            <span>Android Applications</span>
+            <span class="filter-count">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="3d" aria-pressed="false">
+            <span>Interactive 3D</span>
+            <span class="filter-count">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="tools-games" aria-pressed="false">
+            <span>Tools &amp; Games</span>
+            <span class="filter-count">2</span>
+          </button>
+        </div>
+
+        <p class="sr-only" id="filter-status" aria-live="polite">Showing all 9 projects.</p>
+
+        <!-- Compact 3x3 Bento Project Grid (3 balanced rows of 3 = ZERO orphans) -->
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- PROJECT 1: CLINICARAG (Featured) -->
+          <article class="project-card project-featured span-3 reveal" data-categories="ai-ml" style="--card-index: 0;">
+            <div class="project-artwork artwork-clinicarag" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-featured">Featured</span>
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="cg-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#22312A"/>
+                    <stop offset="100%" stop-color="#31443A"/>
+                  </linearGradient>
+                  <radialGradient id="cg-glow" cx="72%" cy="42%" r="55%">
+                    <stop offset="0%" stop-color="#C96F52" stop-opacity="0.32"/>
+                    <stop offset="100%" stop-color="#C96F52" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="560" height="240" fill="url(#cg-grad)"/>
+                <rect width="560" height="240" fill="url(#cg-glow)"/>
+                <!-- Subtle grid -->
+                <g stroke="#E5EBE0" stroke-opacity="0.06" stroke-width="1">
+                  <path d="M0 48h560M0 96h560M0 144h560M0 192h560"/>
+                  <path d="M80 0v240M160 0v240M240 0v240M320 0v240M400 0v240M480 0v240"/>
+                </g>
+                <!-- RAG pipeline connectors -->
+                <g fill="none" stroke="#DFAE72" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="4 4">
+                  <path d="M136 122 C164 122 172 90 198 90"/>
+                  <path d="M136 122 C164 122 172 154 198 154"/>
+                  <path d="M312 90 C338 90 344 122 372 122"/>
+                  <path d="M312 154 C338 154 344 122 372 122"/>
+                </g>
+                <!-- Stage 1: Clinical Input -->
+                <g transform="translate(30, 82)">
+                  <rect width="106" height="80" rx="12" fill="#FFFDF9" fill-opacity="0.08" stroke="#E5EBE0" stroke-opacity="0.22"/>
+                  <rect x="14" y="18" width="44" height="6" rx="3" fill="#DFAE72" fill-opacity="0.85"/>
+                  <rect x="14" y="34" width="76" height="5" rx="2.5" fill="#E5EBE0" fill-opacity="0.5"/>
+                  <rect x="14" y="45" width="60" height="5" rx="2.5" fill="#E5EBE0" fill-opacity="0.35"/>
+                  <text x="14" y="67" fill="#A8B49E" font-size="9" font-family="sans-serif" letter-spacing="0.08em">NER PIPELINE</text>
+                </g>
+                <!-- Stage 2A: Entities -->
+                <g transform="translate(198, 56)">
+                  <rect width="114" height="62" rx="11" fill="#FFFDF9" fill-opacity="0.1" stroke="#A8B49E" stroke-opacity="0.35"/>
+                  <circle cx="18" cy="22" r="5" fill="#C96F52"/>
+                  <text x="29" y="25" fill="#FFFDF9" font-size="10" font-weight="600" font-family="sans-serif">BioBERT + spaCy</text>
+                  <rect x="14" y="38" width="34" height="12" rx="6" fill="#C96F52" fill-opacity="0.28"/>
+                  <rect x="54" y="38" width="44" height="12" rx="6" fill="#A8B49E" fill-opacity="0.28"/>
+                </g>
+                <!-- Stage 2B: ChromaDB -->
+                <g transform="translate(198, 130)">
+                  <rect width="114" height="62" rx="11" fill="#FFFDF9" fill-opacity="0.1" stroke="#DFAE72" stroke-opacity="0.35"/>
+                  <circle cx="18" cy="22" r="5" fill="#DFAE72"/>
+                  <text x="29" y="25" fill="#FFFDF9" font-size="10" font-weight="600" font-family="sans-serif">ChromaDB Index</text>
+                  <text x="14" y="46" fill="#E5EBE0" fill-opacity="0.72" font-size="9.5" font-family="sans-serif">MedQuAD · PubMedQA</text>
+                </g>
+                <!-- Stage 3: Synthesis + Safety -->
+                <g transform="translate(372, 74)">
+                  <rect width="156" height="96" rx="14" fill="#FFFDF9" fill-opacity="0.12" stroke="#E5EBE0" stroke-opacity="0.32"/>
+                  <rect x="14" y="14" width="66" height="18" rx="9" fill="#C96F52" fill-opacity="0.88"/>
+                  <text x="47" y="26" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="600" font-family="sans-serif">LLAMA 3 · 8B</text>
+                  <rect x="14" y="44" width="124" height="6" rx="3" fill="#FFFDF9" fill-opacity="0.65"/>
+                  <rect x="14" y="56" width="102" height="6" rx="3" fill="#FFFDF9" fill-opacity="0.4"/>
+                  <rect x="14" y="72" width="110" height="12" rx="6" fill="#A8B49E" fill-opacity="0.22" stroke="#A8B49E" stroke-opacity="0.4"/>
+                  <circle cx="24" cy="78" r="2.8" fill="#A8B49E"/>
+                  <text x="32" y="81" fill="#E5EBE0" font-size="8" font-family="sans-serif">Red-Flag Safety Shield</text>
+                </g>
+                <!-- Cross medical subtle glyph -->
+                <g transform="translate(508, 28)" fill="#E5EBE0" fill-opacity="0.18">
+                  <rect x="8" y="0" width="6" height="22" rx="2"/>
+                  <rect x="0" y="8" width="22" height="6" rx="2"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Artificial Intelligence | Medical NLP | Retrieval-Augmented Generation</span>
+              </div>
+              <h3 class="project-title">ClinicaRAG</h3>
+              <p class="project-subtitle">AI-Integrated Clinical Decision Support System</p>
+
+              <p class="project-desc">
+                An entity-guided Retrieval-Augmented Generation framework that transforms unstructured clinical text into structured, evidence-linked information. Using a four-stage pipeline with spaCy and BioBERT Named Entity Recognition, it indexes 16,359 MedQuAD and PubMedQA records in ChromaDB and generates cited, evidence-grounded responses through a quantized Llama 3 (8B) engine inside a Streamlit dashboard featuring a What-If Sandbox and Red-Flag Safety Shield.
+              </p>
+
+              <p class="project-note">Reported project evaluation results; intended for decision-support exploration, not as a replacement for professional medical judgment.</p>
+
+              <div class="project-metrics" aria-label="Reported metrics for ClinicaRAG">
+                <div class="metric-chip">
+                  <span class="metric-value">16,359</span>
+                  <span class="metric-label">Medical Knowledge Records</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-value">95.42%</span>
+                  <span class="metric-label">Retrieval Recall</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-value">96.8%–98.2%</span>
+                  <span class="metric-label">Grounded Match Rate</span>
+                </div>
+              </div>
+
+              <ul class="tag-list" aria-label="Technologies used in ClinicaRAG">
+                <li>Python</li>
+                <li>spaCy</li>
+                <li>BioBERT</li>
+                <li>Llama 3 (8B)</li>
+                <li>ChromaDB</li>
+                <li>Streamlit</li>
+                <li>MedQuAD</li>
+                <li>PubMedQA</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://lnkd.in/p/dtPYpNKV"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open ClinicaRAG LinkedIn project post in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                  <span>LinkedIn Project Post</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/KLH-CSE-2026-27-2420030057-ClinicaRAG.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open ClinicaRAG GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: VISIONAI ENGINE (Featured) -->
+          <article class="project-card project-featured span-3 reveal" data-categories="ai-ml" style="--card-index: 1;">
+            <div class="project-artwork artwork-visionai" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-featured">Featured</span>
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="va-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#272D2B"/>
+                    <stop offset="100%" stop-color="#3E352D"/>
+                  </linearGradient>
+                  <radialGradient id="va-glow" cx="30%" cy="55%" r="55%">
+                    <stop offset="0%" stop-color="#DFAE72" stop-opacity="0.24"/>
+                    <stop offset="100%" stop-color="#DFAE72" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="560" height="240" fill="url(#va-grad)"/>
+                <rect width="560" height="240" fill="url(#va-glow)"/>
+                <!-- Stylized urban horizon abstraction -->
+                <g fill="#FFFDF9" fill-opacity="0.06">
+                  <rect x="44" y="138" width="62" height="102" rx="4"/>
+                  <rect x="120" y="96" width="84" height="144" rx="4"/>
+                  <rect x="234" y="128" width="110" height="112" rx="18"/>
+                  <rect x="372" y="88" width="68" height="152" rx="4"/>
+                  <rect x="454" y="118" width="62" height="122" rx="6"/>
+                </g>
+                <!-- Viewfinder corners -->
+                <g stroke="#E5EBE0" stroke-opacity="0.28" stroke-width="2" fill="none">
+                  <path d="M26 52V30h22"/>
+                  <path d="M534 52V30h-22"/>
+                  <path d="M26 188v22h22"/>
+                  <path d="M534 188v22h-22"/>
+                </g>
+                <!-- Bounding Box 1 -->
+                <g>
+                  <rect x="112" y="84" width="102" height="106" rx="4" fill="#DFAE72" fill-opacity="0.07" stroke="#DFAE72" stroke-width="2"/>
+                  <rect x="112" y="64" width="76" height="20" rx="4" fill="#DFAE72"/>
+                  <text x="150" y="77" text-anchor="middle" fill="#242923" font-size="9" font-weight="700" font-family="sans-serif">REGION A</text>
+                  <circle cx="163" cy="137" r="4" fill="#DFAE72"/>
+                </g>
+                <!-- Bounding Box 2 -->
+                <g>
+                  <rect x="242" y="114" width="100" height="82" rx="4" fill="#C96F52" fill-opacity="0.09" stroke="#C96F52" stroke-width="2"/>
+                  <rect x="242" y="94" width="76" height="20" rx="4" fill="#C96F52"/>
+                  <text x="280" y="107" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="700" font-family="sans-serif">REGION B</text>
+                  <circle cx="292" cy="155" r="4" fill="#C96F52"/>
+                </g>
+                <!-- Bounding Box 3 -->
+                <g>
+                  <rect x="378" y="76" width="82" height="114" rx="4" fill="#A8B49E" fill-opacity="0.09" stroke="#A8B49E" stroke-width="2"/>
+                  <rect x="378" y="56" width="70" height="20" rx="4" fill="#A8B49E"/>
+                  <text x="413" y="69" text-anchor="middle" fill="#242923" font-size="9" font-weight="700" font-family="sans-serif">REGION C</text>
+                </g>
+                <!-- Crosshair reticle -->
+                <g stroke="#FFFDF9" stroke-opacity="0.32" stroke-width="1">
+                  <line x1="274" y1="36" x2="286" y2="36"/>
+                  <line x1="280" y1="30" x2="280" y2="42"/>
+                </g>
+                <!-- Bottom telemetry strip -->
+                <rect x="44" y="206" width="136" height="18" rx="9" fill="#FFFDF9" fill-opacity="0.1"/>
+                <circle cx="56" cy="215" r="3" fill="#C96F52"/>
+                <text x="65" y="218" fill="#E5EBE0" font-size="8.5" font-family="sans-serif" letter-spacing="0.05em">COCO · T4 MIXED PRECISION</text>
+              </svg>
+              <span class="scan-line"></span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Artificial Intelligence | Machine Learning | Computer Vision</span>
+              </div>
+              <h3 class="project-title">VisionAI Engine</h3>
+              <p class="project-subtitle">Real-Time Object Detection System</p>
+
+              <p class="project-desc">
+                A real-time YOLO-based object detection system developed using computer vision technology and large-scale image datasets. Covering dataset exploration, exploratory data analysis, model training, validation, and performance evaluation, training was optimized on NVIDIA Tesla T4 GPUs with mixed-precision training, multi-scale augmentation, and cosine learning-rate scheduling for improved localization and inference efficiency.
+              </p>
+
+              <div class="project-metrics" aria-label="Dataset configuration for VisionAI Engine">
+                <div class="metric-chip">
+                  <span class="metric-value">118,287</span>
+                  <span class="metric-label">Training Images</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-value">5,000</span>
+                  <span class="metric-label">Validation Images</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-value">20,288</span>
+                  <span class="metric-label">Test Images</span>
+                </div>
+              </div>
+
+              <ul class="tag-list" aria-label="Technologies used in VisionAI Engine">
+                <li>Python</li>
+                <li>PyTorch</li>
+                <li>TensorFlow</li>
+                <li>YOLO</li>
+                <li>Ultralytics</li>
+                <li>OpenCV</li>
+                <li>COCO Dataset</li>
+                <li>Kaggle</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://object-detection-model-eight.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open VisionAI Engine live project in a new tab"
+                >
+                  <span>Live Project</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Object_Detection_Model.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open VisionAI Engine GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: STAR MOTORS (Featured) -->
+          <article class="project-card project-featured span-3 reveal" data-categories="full-stack web-apps" style="--card-index: 2;">
+            <div class="project-artwork artwork-starmotors" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-featured">Featured</span>
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="sm-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#F1ECE2"/>
+                    <stop offset="100%" stop-color="#E4DCD0"/>
+                  </linearGradient>
+                  <radialGradient id="sm-sun" cx="65%" cy="35%" r="48%">
+                    <stop offset="0%" stop-color="#DFAE72" stop-opacity="0.45"/>
+                    <stop offset="100%" stop-color="#DFAE72" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="560" height="240" fill="url(#sm-grad)"/>
+                <rect width="560" height="240" fill="url(#sm-sun)"/>
+                <!-- Architectural showroom backdrop -->
+                <path d="M0 168 L560 168" stroke="#28362E" stroke-opacity="0.14" stroke-width="1"/>
+                <path d="M70 168 L130 240M190 168 L220 240M310 168 L310 240M430 168 L400 240M510 168 L490 240" stroke="#28362E" stroke-opacity="0.08" stroke-width="1"/>
+                <!-- Minimalist showroom arch -->
+                <path d="M120 168 V88 A160 66 0 0 1 440 88 V168" fill="none" stroke="#C96F52" stroke-opacity="0.22" stroke-width="1.5"/>
+                <!-- Sleek SUV silhouette inspired by showroom -->
+                <g transform="translate(88, 92)">
+                  <ellipse cx="192" cy="84" rx="168" ry="12" fill="#28362E" fill-opacity="0.12"/>
+                  <path d="M36 68 L44 38 C48 26 56 20 68 18 L126 12 C142 6 164 4 218 4 L298 6 C312 8 320 18 324 30 L342 38 C354 42 362 50 364 62 L364 72 L32 72 Z" fill="#28362E"/>
+                  <!-- Windows -->
+                  <path d="M132 18 L208 14 L208 38 L108 38 Z" fill="#DFAE72" fill-opacity="0.28"/>
+                  <path d="M216 14 L290 16 L306 38 L216 38 Z" fill="#E5EBE0" fill-opacity="0.28"/>
+                  <!-- Headlight & trim -->
+                  <rect x="336" y="46" width="22" height="7" rx="3.5" fill="#DFAE72"/>
+                  <rect x="36" y="48" width="14" height="6" rx="3" fill="#C96F52"/>
+                  <line x1="112" y1="54" x2="294" y2="54" stroke="#F8F6F1" stroke-opacity="0.22" stroke-width="1.5"/>
+                  <!-- Wheels -->
+                  <circle cx="98" cy="74" r="24" fill="#1D2621"/>
+                  <circle cx="98" cy="74" r="13" fill="#E8E1D7"/>
+                  <circle cx="98" cy="74" r="5" fill="#28362E"/>
+                  <circle cx="294" cy="74" r="24" fill="#1D2621"/>
+                  <circle cx="294" cy="74" r="13" fill="#E8E1D7"/>
+                  <circle cx="294" cy="74" r="5" fill="#28362E"/>
+                </g>
+                <!-- Floating showroom feature tags -->
+                <g font-family="sans-serif" font-size="9" font-weight="600">
+                  <rect x="36" y="198" width="102" height="24" rx="12" fill="#FFFDF9" stroke="#E8E1D7"/>
+                  <text x="87" y="213" text-anchor="middle" fill="#28362E">Smart Compare</text>
+                  <rect x="148" y="198" width="114" height="24" rx="12" fill="#FFFDF9" stroke="#E8E1D7"/>
+                  <text x="205" y="213" text-anchor="middle" fill="#28362E">Trade-In Valuation</text>
+                  <rect x="272" y="198" width="90" height="24" rx="12" fill="#C96F52"/>
+                  <text x="317" y="213" text-anchor="middle" fill="#FFFFFF">Inventory</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Full-Stack Development | Automotive Web Application</span>
+              </div>
+              <h3 class="project-title">Star Motors</h3>
+              <p class="project-subtitle">Modern Car Showroom &amp; Sales Platform</p>
+
+              <p class="project-desc">
+                A modern car-showroom web application delivering a streamlined vehicle discovery and shopping experience. It combines a curated inventory (including models like the Wagon R ZXi+, Thar Roxx, and Land Rover Defender) with multi-facet search and filtering, an interactive Smart Compare tool, trade-in valuation, and dedicated customer benefit and support highlights.
+              </p>
+
+              <details class="card-features">
+                <summary>
+                  <span>Key Features (8)</span>
+                  <svg class="icon icon-plus" aria-hidden="true"><use href="#icon-plus"></use></svg>
+                </summary>
+                <ul class="feature-list">
+                  <li>Dynamic vehicle listings</li>
+                  <li>Search &amp; filtering (brand, price, body style, fuel, transmission)</li>
+                  <li>Vehicle comparison</li>
+                  <li>Smart Compare tool</li>
+                  <li>Trade-in valuation</li>
+                  <li>Contact section</li>
+                  <li>Customer benefit highlights</li>
+                  <li>Get Directions section</li>
+                </ul>
+              </details>
+
+              <ul class="tag-list" aria-label="Technologies used in Star Motors">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Tailwind CSS</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://car-sales-ruby.vercel.app/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open Star Motors live website in a new tab"
+                >
+                  <span>Live Website</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Car_Sales"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open Star Motors GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: SOLAR SYSTEM EXPLORATION (Featured) -->
+          <article class="project-card project-featured span-3 reveal" data-categories="3d web-apps" style="--card-index: 3;">
+            <div class="project-artwork artwork-solar" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-featured">Featured</span>
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <radialGradient id="sol-bg" cx="46%" cy="50%" r="65%">
+                    <stop offset="0%" stop-color="#2E3240"/>
+                    <stop offset="100%" stop-color="#171A21"/>
+                  </radialGradient>
+                  <radialGradient id="sol-sun" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FFF0C2"/>
+                    <stop offset="45%" stop-color="#DFAE72"/>
+                    <stop offset="100%" stop-color="#C96F52" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="560" height="240" fill="url(#sol-bg)"/>
+                <!-- Starfield -->
+                <g fill="#FFFDF9">
+                  <circle cx="48" cy="34" r="1.1" opacity="0.7"/>
+                  <circle cx="110" cy="68" r="1.4" opacity="0.5"/>
+                  <circle cx="164" cy="24" r="0.9" opacity="0.6"/>
+                  <circle cx="298" cy="36" r="1.3" opacity="0.7"/>
+                  <circle cx="430" cy="30" r="1" opacity="0.5"/>
+                  <circle cx="512" cy="54" r="1.5" opacity="0.8"/>
+                  <circle cx="490" cy="184" r="1.2" opacity="0.6"/>
+                  <circle cx="72" cy="196" r="1.2" opacity="0.6"/>
+                  <circle cx="388" cy="212" r="1" opacity="0.45"/>
+                  <circle cx="144" cy="206" r="0.8" opacity="0.5"/>
+                  <circle cx="466" cy="108" r="1" opacity="0.6"/>
+                  <circle cx="32" cy="128" r="0.9" opacity="0.45"/>
+                </g>
+                <!-- Elliptical Orbits -->
+                <g fill="none" stroke="#E5EBE0" stroke-opacity="0.18" stroke-width="1">
+                  <ellipse cx="268" cy="122" rx="68" ry="26" transform="rotate(-8 268 122)"/>
+                  <ellipse cx="268" cy="122" rx="116" ry="44" transform="rotate(-8 268 122)"/>
+                  <ellipse cx="268" cy="122" rx="168" ry="64" transform="rotate(-8 268 122)"/>
+                  <ellipse cx="268" cy="122" rx="224" ry="86" transform="rotate(-8 268 122)"/>
+                </g>
+                <!-- Glowing Sun -->
+                <circle cx="268" cy="122" r="46" fill="url(#sol-sun)"/>
+                <circle cx="268" cy="122" r="18" fill="#F2C887"/>
+                <!-- Planets -->
+                <circle cx="324" cy="102" r="5" fill="#A8B49E"/>
+                <circle cx="164" cy="144" r="7.5" fill="#6F95B5"/>
+                <circle cx="418" cy="86" r="6.5" fill="#C96F52"/>
+                <!-- Saturn with ring -->
+                <g transform="translate(100, 174) rotate(-18)">
+                  <ellipse cx="0" cy="0" rx="20" ry="5.5" fill="none" stroke="#DFAE72" stroke-opacity="0.7" stroke-width="2"/>
+                  <circle cx="0" cy="0" r="9.5" fill="#DFAE72"/>
+                  <path d="M-20 0 A20 5.5 0 0 0 20 0" fill="none" stroke="#F8E1B4" stroke-opacity="0.85" stroke-width="2"/>
+                </g>
+                <circle cx="478" cy="134" r="5.5" fill="#8E9EC2"/>
+                <!-- Simulation speed pill -->
+                <g transform="translate(36, 196)">
+                  <rect width="166" height="24" rx="12" fill="#FFFDF9" fill-opacity="0.1" stroke="#E5EBE0" stroke-opacity="0.22"/>
+                  <text x="20" y="15" fill="#DFAE72" font-size="8.5" font-weight="700" font-family="sans-serif">1x</text>
+                  <text x="52" y="15" fill="#E5EBE0" font-size="8.5" font-family="sans-serif" opacity="0.8">100x</text>
+                  <text x="94" y="15" fill="#E5EBE0" font-size="8.5" font-family="sans-serif" opacity="0.8">10k</text>
+                  <text x="132" y="15" fill="#E5EBE0" font-size="8.5" font-family="sans-serif" opacity="0.8">1M</text>
+                </g>
+              </svg>
+              <span class="orbit-spark" aria-hidden="true"></span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">3D Web Development | Interactive Visualization</span>
+              </div>
+              <h3 class="project-title">Solar System Exploration</h3>
+              <p class="project-subtitle">Interactive 3D Solar System Explorer</p>
+
+              <p class="project-desc">
+                An interactive 3D web experience visualizing the Sun, planets, and orbital paths within an immersive space environment. Supports real-time and time-lapse observation with UTC date and time controls, custom date selection, play/pause, rewind/fast-forward, orbital speed presets (1x, 100x, 10k, 1M), celestial object search, and toggleable visualization layers.
+              </p>
+
+              <details class="card-features">
+                <summary>
+                  <span>Key Features (12)</span>
+                  <svg class="icon icon-plus" aria-hidden="true"><use href="#icon-plus"></use></svg>
+                </summary>
+                <ul class="feature-list">
+                  <li>Interactive 3D solar system</li>
+                  <li>Sun &amp; planetary visualization</li>
+                  <li>Orbital path visualization</li>
+                  <li>Real-time simulation</li>
+                  <li>Time-lapse simulation</li>
+                  <li>UTC date &amp; time display</li>
+                  <li>Custom date selection</li>
+                  <li>Play &amp; pause controls</li>
+                  <li>Rewind &amp; fast-forward</li>
+                  <li>Multiple orbital speed presets (1x, 100x, 10k, 1M)</li>
+                  <li>Celestial object search</li>
+                  <li>Visualization layer controls</li>
+                </ul>
+              </details>
+
+              <ul class="tag-list" aria-label="Technologies used in Solar System Exploration">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Three.js</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://solar-system-exploration-xi.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Explore Solar System Exploration live project in a new tab"
+                >
+                  <span>Explore Live Project</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Solar_System_Exploration.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open Solar System Exploration GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: STAR CINEMA -->
+          <article class="project-card span-2 reveal" data-categories="ai-ml web-apps" style="--card-index: 4;">
+            <div class="project-artwork artwork-cinema" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 420 210" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="sc-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#282321"/>
+                    <stop offset="100%" stop-color="#4A2D25"/>
+                  </linearGradient>
+                  <radialGradient id="sc-glow" cx="70%" cy="30%" r="55%">
+                    <stop offset="0%" stop-color="#C96F52" stop-opacity="0.38"/>
+                    <stop offset="100%" stop-color="#C96F52" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="420" height="210" fill="url(#sc-grad)"/>
+                <rect width="420" height="210" fill="url(#sc-glow)"/>
+                <!-- Stylized poster cards fan -->
+                <rect x="44" y="54" width="84" height="118" rx="9" fill="#3B3330" stroke="#FFFDF9" stroke-opacity="0.16" transform="rotate(-7 86 113)"/>
+                <rect x="292" y="54" width="84" height="118" rx="9" fill="#3D312C" stroke="#FFFDF9" stroke-opacity="0.16" transform="rotate(7 334 113)"/>
+                <rect x="148" y="34" width="124" height="148" rx="12" fill="#211C1A" stroke="#DFAE72" stroke-opacity="0.45" stroke-width="1.4"/>
+                <!-- Featured poster glow strip -->
+                <circle cx="210" cy="96" r="24" fill="#C96F52" fill-opacity="0.9"/>
+                <polygon points="204,84 224,96 204,108" fill="#FFFDF9"/>
+                <rect x="172" y="138" width="76" height="6" rx="3" fill="#FFFDF9" fill-opacity="0.72"/>
+                <rect x="184" y="151" width="52" height="5" rx="2.5" fill="#DFAE72" fill-opacity="0.75"/>
+                <!-- Film perforations subtle -->
+                <g fill="#FFFDF9" fill-opacity="0.14">
+                  <rect x="18" y="24" width="8" height="12" rx="2"/>
+                  <rect x="18" y="54" width="8" height="12" rx="2"/>
+                  <rect x="18" y="84" width="8" height="12" rx="2"/>
+                  <rect x="18" y="114" width="8" height="12" rx="2"/>
+                  <rect x="18" y="144" width="8" height="12" rx="2"/>
+                  <rect x="18" y="174" width="8" height="12" rx="2"/>
+                  <rect x="394" y="24" width="8" height="12" rx="2"/>
+                  <rect x="394" y="54" width="8" height="12" rx="2"/>
+                  <rect x="394" y="84" width="8" height="12" rx="2"/>
+                  <rect x="394" y="114" width="8" height="12" rx="2"/>
+                  <rect x="394" y="144" width="8" height="12" rx="2"/>
+                  <rect x="394" y="174" width="8" height="12" rx="2"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Machine Learning | Web Development | Recommendation Systems</span>
+              </div>
+              <h3 class="project-title">Star Cinema</h3>
+              <p class="project-subtitle">Machine Learning-Based Movie Recommendation Platform</p>
+
+              <p class="project-desc">
+                A streaming-inspired movie discovery and recommendation platform featuring Home, Movies &amp; Series, and My List sections, search and profile controls, a cinematic hero banner with synopsis and More Info interaction, and curated ML discovery rows including Top Picks For You (ML Recommended), Trending Now, and Popular.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used in Star Cinema">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>Flask</li>
+                <li>scikit-learn</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://dhanush3183.github.io/Movie_Recommendation_System/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open Star Cinema live website in a new tab"
+                >
+                  <span>Live Website</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Movie_Recommendation_System.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open Star Cinema GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 6: AURAPULSE -->
+          <article class="project-card span-2 reveal" data-categories="android" style="--card-index: 5;">
+            <div class="project-artwork artwork-aurapulse" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 420 210" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="ap-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#E5EBE0"/>
+                    <stop offset="100%" stop-color="#D2DECA"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="210" fill="url(#ap-grad)"/>
+                <!-- Soft ambient circles -->
+                <circle cx="95" cy="60" r="80" fill="#A8B49E" fill-opacity="0.22"/>
+                <circle cx="340" cy="170" r="70" fill="#C96F52" fill-opacity="0.1"/>
+                <!-- Stylized phone chassis -->
+                <g transform="translate(142, 20)">
+                  <rect width="136" height="190" rx="22" fill="#28362E"/>
+                  <rect x="6" y="6" width="124" height="178" rx="17" fill="#FFFDF9"/>
+                  <rect x="48" y="13" width="40" height="5" rx="2.5" fill="#E8E1D7"/>
+                  <!-- Pulse waveform -->
+                  <rect x="16" y="30" width="104" height="44" rx="10" fill="#E5EBE0"/>
+                  <polyline points="22,52 38,52 46,38 56,66 66,44 74,56 84,52 114,52" fill="none" stroke="#C96F52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- Local bar chart -->
+                  <g fill="#28362E">
+                    <rect x="20" y="112" width="12" height="24" rx="4" fill-opacity="0.25"/>
+                    <rect x="38" y="100" width="12" height="36" rx="4" fill-opacity="0.45"/>
+                    <rect x="56" y="92" width="12" height="44" rx="4" fill="#C96F52"/>
+                    <rect x="74" y="104" width="12" height="32" rx="4" fill-opacity="0.45"/>
+                    <rect x="92" y="88" width="12" height="48" rx="4"/>
+                  </g>
+                  <!-- Split pills -->
+                  <rect x="18" y="148" width="32" height="14" rx="7" fill="#28362E"/>
+                  <text x="34" y="158" text-anchor="middle" fill="#FFFFFF" font-size="6.8" font-family="sans-serif">PPL</text>
+                  <rect x="54" y="148" width="52" height="14" rx="7" fill="#E5EBE0"/>
+                  <text x="80" y="158" text-anchor="middle" fill="#28362E" font-size="6.8" font-family="sans-serif">Offline</text>
+                </g>
+                <!-- Floating badge -->
+                <rect x="28" y="144" width="96" height="26" rx="13" fill="#FFFDF9" stroke="#C9D3C2"/>
+                <text x="76" y="160" text-anchor="middle" fill="#28362E" font-size="9" font-weight="600" font-family="sans-serif">40+ Exercises</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Android Development | Fitness Technology</span>
+              </div>
+              <h3 class="project-title">AuraPulse</h3>
+              <p class="project-subtitle">Offline-First AI-Inspired Fitness Planner</p>
+
+              <p class="project-desc">
+                A native offline-first Android fitness planner that creates reproducible workout and nutrition plans with no accounts, internet, ads, tracking, or cloud AI. Features Full Body, Upper/Lower, and Push/Pull/Legs splits, lower-impact substitutions with reasoning, an active workout player with rest timers and crash-resilient session recovery, a 40+ exercise catalog, local progress charts, nutrition insights, and body analytics.
+              </p>
+
+              <details class="card-features">
+                <summary>
+                  <span>Key Features (13)</span>
+                  <svg class="icon icon-plus" aria-hidden="true"><use href="#icon-plus"></use></svg>
+                </summary>
+                <ul class="feature-list">
+                  <li>Offline-first architecture</li>
+                  <li>Personalized workout planning</li>
+                  <li>Multiple workout splits</li>
+                  <li>Equipment-based exercise selection</li>
+                  <li>Low-impact exercise substitutions</li>
+                  <li>Workout player &amp; coaching cues</li>
+                  <li>Rest timers</li>
+                  <li>Set, rep &amp; weight tracking</li>
+                  <li>Crash-resilient session recovery</li>
+                  <li>40+ exercise catalog</li>
+                  <li>Local progress charts</li>
+                  <li>Nutrition knowledge base</li>
+                  <li>Body analytics</li>
+                </ul>
+              </details>
+
+              <ul class="tag-list" aria-label="Technologies used in AuraPulse">
+                <li>Kotlin</li>
+                <li>Gradle</li>
+                <li>Android Studio</li>
+                <li>Jetpack Compose</li>
+                <li>SQLite</li>
+                <li>MVVM</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://fitness-planner-six-lac.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open AuraPulse live website preview in a new tab"
+                >
+                  <span>Live Website Preview</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/fitness-planner.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open AuraPulse GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 7: STARMATH -->
+          <article class="project-card span-2 reveal" data-categories="web-apps tools-games" style="--card-index: 6;">
+            <div class="project-artwork artwork-starmath" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 420 210" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="stm-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#F7F3EB"/>
+                    <stop offset="100%" stop-color="#EAE3D7"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="210" fill="url(#stm-grad)"/>
+                <!-- Graph coordinate grid -->
+                <g stroke="#28362E" stroke-opacity="0.08" stroke-width="1">
+                  <path d="M0 35h420M0 70h420M0 105h420M0 140h420M0 175h420"/>
+                  <path d="M52 0v210M105 0v210M158 0v210M210 0v210M262 0v210M315 0v210M368 0v210"/>
+                </g>
+                <!-- Axes -->
+                <line x1="28" y1="105" x2="392" y2="105" stroke="#28362E" stroke-opacity="0.22" stroke-width="1.2"/>
+                <line x1="158" y1="22" x2="158" y2="188" stroke="#28362E" stroke-opacity="0.22" stroke-width="1.2"/>
+                <!-- Sine curve -->
+                <path d="M28 105 C78 24, 118 24, 158 105 S238 186, 288 105 S356 42, 392 92" fill="none" stroke="#C96F52" stroke-width="2.6" stroke-linecap="round"/>
+                <!-- Secondary polynomial curve -->
+                <path d="M40 162 Q158 26 286 154 T392 48" fill="none" stroke="#28362E" stroke-opacity="0.35" stroke-width="1.6" stroke-dasharray="5 4"/>
+                <!-- Key math chips -->
+                <g transform="translate(274, 52)">
+                  <rect width="114" height="72" rx="12" fill="#FFFDF9" stroke="#E0D7C9"/>
+                  <text x="16" y="28" fill="#28362E" font-size="16" font-weight="600" font-family="Georgia, serif">∫ f(x) dx</text>
+                  <rect x="16" y="42" width="38" height="16" rx="6" fill="#E5EBE0"/>
+                  <text x="35" y="53" text-anchor="middle" fill="#28362E" font-size="8.5" font-weight="600" font-family="sans-serif">Matrix</text>
+                  <rect x="60" y="42" width="38" height="16" rx="6" fill="#C96F52" fill-opacity="0.18"/>
+                  <text x="79" y="53" text-anchor="middle" fill="#B0573B" font-size="8.5" font-weight="600" font-family="sans-serif">Stats</text>
+                </g>
+                <g transform="translate(36, 134)">
+                  <rect width="104" height="44" rx="10" fill="#28362E"/>
+                  <text x="14" y="21" fill="#DFAE72" font-size="9" font-family="monospace">sin(π/3)</text>
+                  <text x="14" y="34" fill="#FFFDF9" font-size="11" font-weight="600" font-family="monospace">= 0.8660</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Web Development | Mathematics | Developer Tools</span>
+              </div>
+              <h3 class="project-title">StarMath</h3>
+              <p class="project-subtitle">Scientific Calculator &amp; Comprehensive Mathematics Suite</p>
+
+              <p class="project-desc">
+                StarMath (v2.0 Premium Light Edition) is a browser-based scientific calculator and mathematics toolkit offering Basic and Scientific modes with real-time calculation history. A dedicated navigation sidebar unlocks specialized utilities for equation solving, matrices, calculus and series, vectors, statistics, complex numbers, financial math, units, inequalities, ratios, bases, and function graphing.
+              </p>
+
+              <details class="card-features">
+                <summary>
+                  <span>Key Features (16)</span>
+                  <svg class="icon icon-plus" aria-hidden="true"><use href="#icon-plus"></use></svg>
+                </summary>
+                <ul class="feature-list">
+                  <li>Basic Calculator</li>
+                  <li>Scientific Calculator</li>
+                  <li>Calculation History</li>
+                  <li>Higher Calculator</li>
+                  <li>Equation Solver</li>
+                  <li>Matrix Calculator</li>
+                  <li>Calculus &amp; Series</li>
+                  <li>Vector Calculator</li>
+                  <li>Statistics &amp; Probability</li>
+                  <li>Base Converter</li>
+                  <li>Complex Numbers</li>
+                  <li>Financial Calculator</li>
+                  <li>Unit Converter</li>
+                  <li>Inequality Solver</li>
+                  <li>Ratio Solver</li>
+                  <li>Function Grapher</li>
+                </ul>
+              </details>
+
+              <ul class="tag-list" aria-label="Technologies used in StarMath">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://dhanush3183.github.io/Scientific_Calculator/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Open StarMath live website in a new tab"
+                >
+                  <span>Live Website</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Scientific_Calculator.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open StarMath GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 8: MULTI GAME ZONE -->
+          <article class="project-card span-3 reveal" data-categories="web-apps tools-games" style="--card-index: 7;">
+            <div class="project-artwork artwork-gamezone" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gz-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1E4B52"/>
+                    <stop offset="100%" stop-color="#2D6A70"/>
+                  </linearGradient>
+                </defs>
+                <rect width="560" height="220" fill="url(#gz-grad)"/>
+                <circle cx="480" cy="40" r="90" fill="#DFAE72" fill-opacity="0.14"/>
+                <circle cx="60" cy="195" r="80" fill="#A8B49E" fill-opacity="0.16"/>
+                <!-- Miniature arcade game tiles grid -->
+                <g transform="translate(58, 44)">
+                  <!-- Tile 1: Snake -->
+                  <rect x="0" y="0" width="96" height="62" rx="14" fill="#FFFDF9" fill-opacity="0.14" stroke="#FFFDF9" stroke-opacity="0.22"/>
+                  <polyline points="20,40 42,40 42,22 68,22 68,36" fill="none" stroke="#A8E0B6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="78" cy="46" r="4.5" fill="#C96F52"/>
+                  <!-- Tile 2: 2048 -->
+                  <rect x="114" y="0" width="96" height="62" rx="14" fill="#DFAE72"/>
+                  <text x="162" y="38" text-anchor="middle" fill="#242923" font-size="20" font-weight="800" font-family="sans-serif">2048</text>
+                  <!-- Tile 3: Tic Tac Toe -->
+                  <rect x="228" y="0" width="96" height="62" rx="14" fill="#FFFDF9" fill-opacity="0.92"/>
+                  <path d="M262 14v34M290 14v34M246 25h60M246 39h60" stroke="#2D6A70" stroke-opacity="0.3" stroke-width="1.5"/>
+                  <text x="254" y="22" text-anchor="middle" fill="#C96F52" font-size="11" font-weight="700" font-family="sans-serif">X</text>
+                  <circle cx="276" cy="32" r="5" fill="none" stroke="#2D6A70" stroke-width="2"/>
+                  <!-- Tile 4: Brick Breaker -->
+                  <rect x="342" y="0" width="96" height="62" rx="14" fill="#FFFDF9" fill-opacity="0.14" stroke="#FFFDF9" stroke-opacity="0.22"/>
+                  <rect x="358" y="14" width="18" height="8" rx="2" fill="#C96F52"/>
+                  <rect x="380" y="14" width="18" height="8" rx="2" fill="#DFAE72"/>
+                  <rect x="402" y="14" width="18" height="8" rx="2" fill="#A8B49E"/>
+                  <circle cx="388" cy="36" r="4" fill="#FFFDF9"/>
+                  <rect x="372" y="48" width="34" height="5" rx="2.5" fill="#FFFDF9"/>
+
+                  <!-- Bottom Row -->
+                  <!-- Tile 5: Flappy / Jump -->
+                  <rect x="57" y="76" width="96" height="62" rx="14" fill="#C96F52" fill-opacity="0.92"/>
+                  <rect x="116" y="76" width="16" height="24" rx="3" fill="#28362E" fill-opacity="0.65"/>
+                  <rect x="116" y="118" width="16" height="20" rx="3" fill="#28362E" fill-opacity="0.65"/>
+                  <circle cx="88" cy="108" r="8" fill="#FFFDF9"/>
+                  <!-- Tile 6: Memory Cards -->
+                  <rect x="171" y="76" width="96" height="62" rx="14" fill="#FFFDF9" fill-opacity="0.14" stroke="#FFFDF9" stroke-opacity="0.22"/>
+                  <rect x="188" y="88" width="26" height="36" rx="5" fill="#DFAE72" transform="rotate(-6 201 106)"/>
+                  <rect x="220" y="90" width="26" height="36" rx="5" fill="#FFFDF9" transform="rotate(6 233 108)"/>
+                  <!-- Tile 7: 15 Games badge -->
+                  <rect x="285" y="76" width="96" height="62" rx="14" fill="#28362E"/>
+                  <text x="333" y="106" text-anchor="middle" fill="#DFAE72" font-size="18" font-weight="800" font-family="sans-serif">15+</text>
+                  <text x="333" y="122" text-anchor="middle" fill="#E5EBE0" font-size="9" font-family="sans-serif">MINI GAMES</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Web Development | Games | Interactive Applications</span>
+              </div>
+              <h3 class="project-title">Multi Game Zone</h3>
+              <p class="project-subtitle">Browser-Based Collection of Casual Mini Games</p>
+
+              <p class="project-desc">
+                A browser-based gaming hub bringing together 15 casual, arcade, puzzle, and reflex mini-games (with a More Games option) inside one easy-to-navigate platform. Includes Snake Game, Flappy Bird, Brick Breaker, Virus Dodger, Platform Jump, Red Ball, 2048, Tic Tac Toe, Memory Cards, Picture Puzzle, Number Guessing, Speed Typing, and Cross The River with rounded game tiles and a teal-blue visual identity.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used in Multi Game Zone">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://dhanush3183.github.io/Game-Zone/HomePage.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  aria-label="Play games on Multi Game Zone in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-gamepad"></use></svg>
+                  <span>Play Games</span>
+                  <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <a
+                  href="https://github.com/Dhanush3183/Game-Zone.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                  aria-label="Open Multi Game Zone GitHub repository in a new tab"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 9: SMART RESTAURANT MANAGEMENT SYSTEM (No public URL) -->
+          <article class="project-card span-3 reveal" data-categories="full-stack" style="--card-index: 8;">
+            <div class="project-artwork artwork-restaurant" aria-hidden="true">
+              <div class="art-top-meta">
+                <span class="art-badge-note">Illustrated Preview</span>
+              </div>
+              <svg class="art-svg" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="rr-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#ECE3D5"/>
+                    <stop offset="100%" stop-color="#E1D5C3"/>
+                  </linearGradient>
+                </defs>
+                <rect width="560" height="220" fill="url(#rr-grad)"/>
+                <!-- Dashboard panels illustration -->
+                <g transform="translate(46, 36)">
+                  <rect width="468" height="148" rx="16" fill="#FFFDF9" stroke="#D8CEBE" stroke-width="1.2"/>
+                  <!-- Top bar -->
+                  <rect x="16" y="16" width="120" height="10" rx="5" fill="#28362E" fill-opacity="0.75"/>
+                  <circle cx="436" cy="21" r="4" fill="#C96F52"/>
+                  <circle cx="422" cy="21" r="4" fill="#DFAE72"/>
+                  <circle cx="408" cy="21" r="4" fill="#A8B49E"/>
+                  <line x1="0" y1="40" x2="468" y2="40" stroke="#E8E1D7"/>
+                  <!-- 3 Columns: Orders, Inventory, Workflow -->
+                  <g transform="translate(18, 56)">
+                    <rect width="134" height="74" rx="10" fill="#F8F6F1" stroke="#E8E1D7"/>
+                    <text x="12" y="22" fill="#B0573B" font-size="8.5" font-weight="700" font-family="sans-serif" letter-spacing="0.06em">OPERATIONS</text>
+                    <rect x="12" y="34" width="96" height="6" rx="3" fill="#28362E" fill-opacity="0.22"/>
+                    <rect x="12" y="46" width="76" height="6" rx="3" fill="#28362E" fill-opacity="0.14"/>
+                    <rect x="12" y="58" width="50" height="6" rx="3" fill="#C96F52" fill-opacity="0.65"/>
+                  </g>
+                  <g transform="translate(167, 56)">
+                    <rect width="134" height="74" rx="10" fill="#F8F6F1" stroke="#E8E1D7"/>
+                    <text x="12" y="22" fill="#28362E" font-size="8.5" font-weight="700" font-family="sans-serif" letter-spacing="0.06em">INVENTORY</text>
+                    <rect x="12" y="48" width="14" height="16" rx="3" fill="#A8B49E"/>
+                    <rect x="32" y="36" width="14" height="28" rx="3" fill="#28362E" fill-opacity="0.7"/>
+                    <rect x="52" y="42" width="14" height="22" rx="3" fill="#DFAE72"/>
+                    <rect x="72" y="30" width="14" height="34" rx="3" fill="#C96F52"/>
+                    <rect x="92" y="40" width="14" height="24" rx="3" fill="#A8B49E"/>
+                  </g>
+                  <g transform="translate(316, 56)">
+                    <rect width="134" height="74" rx="10" fill="#28362E"/>
+                    <text x="12" y="22" fill="#DFAE72" font-size="8.5" font-weight="700" font-family="sans-serif" letter-spacing="0.06em">STACK</text>
+                    <rect x="12" y="32" width="52" height="14" rx="7" fill="#FFFDF9" fill-opacity="0.14"/>
+                    <text x="38" y="42" text-anchor="middle" fill="#FFFDF9" font-size="7.5" font-family="sans-serif">Spring Boot</text>
+                    <rect x="70" y="32" width="46" height="14" rx="7" fill="#FFFDF9" fill-opacity="0.14"/>
+                    <text x="93" y="42" text-anchor="middle" fill="#FFFDF9" font-size="7.5" font-family="sans-serif">React</text>
+                    <rect x="12" y="52" width="52" height="14" rx="7" fill="#C96F52" fill-opacity="0.75"/>
+                    <text x="38" y="62" text-anchor="middle" fill="#FFFFFF" font-size="7.5" font-family="sans-serif">MySQL</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Full-Stack Development | Enterprise Web Application</span>
+              </div>
+              <h3 class="project-title">Smart Restaurant Management System</h3>
+              <p class="project-subtitle">Full-Stack Restaurant Operations Platform</p>
+
+              <p class="project-desc">
+                A full-stack web application designed to streamline restaurant operations, optimize inventory management, and improve daily workflows for restaurant owners and staff. Built on a structured three-tier architecture combining a Java and Spring Boot backend, a React frontend, and a MySQL relational database.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used in Smart Restaurant Management System">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>React</li>
+                <li>MySQL</li>
+              </ul>
+
+              <div class="project-actions project-actions-private">
+                <span class="private-status">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                  <span>Private / Local Full-Stack Project — No public URL available</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section section-about about-section" id="about" aria-labelledby="about-heading">
+      <div class="section-ambient ambient-about" aria-hidden="true">
+        <span class="amb-blob amb-blob-about-1"></span>
+        <span class="amb-blob amb-blob-about-2"></span>
+        <span class="float-shape shape-diamond shape-a1"></span>
+      </div>
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2 id="about-heading" class="section-title">A Little More About Me</h2>
+            <div class="about-copy">
+              <p>
+                I'm Paidi Dhanush, a Computer Science undergraduate at Koneru Lakshmaiah Education Foundation, specializing in AI-Driven Language Technologies.
+              </p>
+              <p>
+                My interests lie at the intersection of Artificial Intelligence, Full-Stack Development, Machine Learning, and Agentic AI.
+              </p>
+              <p>
+                I enjoy building modern web applications, experimenting with AI models, exploring intelligent automation, and developing practical software solutions.
+              </p>
+              <p>
+                I have experience working with Python, Java, JavaScript, web technologies, AI frameworks, and databases through academic and personal projects.
+              </p>
+              <p>
+                Alongside developing applications, I focus on writing clean, maintainable code, debugging, code review, Git version control, and continuously improving my engineering skills.
+              </p>
+              <p>
+                I enjoy working independently as well as collaborating with others, approaching challenges with curiosity, critical thinking, and a problem-solving mindset.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-highlights">
+            <article class="highlight-card highlight-tone-terracotta reveal" style="--card-index: 0;">
+              <div class="highlight-icon icon-tone-terracotta" aria-hidden="true">
+                <svg class="icon"><use href="#icon-sparkles"></use></svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Artificial Intelligence</h3>
+                <p class="highlight-desc">Exploring intelligent systems, LLM integration, and Agentic AI automation.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card highlight-tone-forest reveal" style="--card-index: 1;">
+              <div class="highlight-icon icon-tone-forest" aria-hidden="true">
+                <svg class="icon"><use href="#icon-layers"></use></svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Full-Stack Development</h3>
+                <p class="highlight-desc">Building modern web applications and interactive digital experiences.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card highlight-tone-gold reveal" style="--card-index: 2;">
+              <div class="highlight-icon icon-tone-gold" aria-hidden="true">
+                <svg class="icon"><use href="#icon-compass"></use></svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Continuous Learning</h3>
+                <p class="highlight-desc">Experimenting with emerging technologies and developing practical projects.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section section-skills skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="section-ambient ambient-skills" aria-hidden="true">
+        <span class="amb-blob amb-blob-skills-1"></span>
+        <span class="amb-blob amb-blob-skills-2"></span>
+        <span class="float-shape shape-ring shape-s1"></span>
+        <span class="float-shape shape-dot shape-s2"></span>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">TECHNICAL EXPERTISE</p>
+          <h2 id="skills-heading" class="section-title">Technologies &amp; Skills</h2>
+          <p class="section-intro">
+            The tools, technologies, and skills I use to explore ideas, build applications, and develop intelligent software solutions.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-span-4 skill-tone-terracotta reveal" style="--card-index: 0;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-code"></use></svg>
+              </div>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C++ (Basics)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-4 skill-tone-sage reveal" style="--card-index: 1;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-layout"></use></svg>
+              </div>
+              <h3>Frontend Development</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-4 skill-tone-forest reveal" style="--card-index: 2;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-server"></use></svg>
+              </div>
+              <h3>Backend Development</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Spring Boot</li>
+              <li>Node.js</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-6 skill-tone-gold reveal" style="--card-index: 3;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-cpu"></use></svg>
+              </div>
+              <h3>Artificial Intelligence &amp; Automation</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Agentic AI Automation</li>
+              <li>LLM Integration</li>
+              <li>Artificial Intelligence</li>
+              <li>Machine Learning</li>
+              <li>Data Visualization Tools</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-6 skill-tone-sage reveal" style="--card-index: 4;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-database"></use></svg>
+              </div>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-6 skill-tone-forest reveal" style="--card-index: 5;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-git"></use></svg>
+              </div>
+              <h3>Development &amp; Engineering</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Debugging</li>
+              <li>Code Review</li>
+              <li>Version Control</li>
+              <li>Clean and Maintainable Code</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-span-6 skill-tone-terracotta reveal" style="--card-index: 6;">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-users"></use></svg>
+              </div>
+              <h3>Professional Skills</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Problem Solving</li>
+              <li>Critical Thinking</li>
+              <li>Teamwork and Collaboration</li>
+              <li>Time Management</li>
+              <li>Adaptability</li>
+              <li>Multitasking</li>
+              <li>Positive Attitude</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section class="section section-experience experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="section-ambient ambient-experience" aria-hidden="true">
+        <span class="amb-blob amb-blob-exp-1"></span>
+        <span class="amb-blob amb-blob-exp-2"></span>
+        <span class="float-shape shape-pill shape-e1"></span>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">EXPERIENCE</p>
+          <h2 id="experience-heading" class="section-title">Professional Experience</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-marker" aria-hidden="true">
+            <svg class="icon"><use href="#icon-briefcase"></use></svg>
+          </div>
+
+          <article class="experience-card">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role">AI &amp; Prompt Engineering Intern</h3>
+                <p class="experience-org">Vault Of Codes</p>
+              </div>
+              <span class="duration-badge">1 Month</span>
+            </div>
+
+            <p class="experience-summary">
+              Worked on prompt engineering strategies, AI workflow optimization, and evaluating Large Language Model configurations to improve response relevance, model performance, and automation efficiency.
+            </p>
+
+            <ul class="achievement-list">
+              <li class="achievement-item">
+                <span class="achievement-stat">50+</span>
+                <p>Developed and optimized advanced prompt-engineering strategies, improving model accuracy and task-specific response relevance across 50+ test scenarios.</p>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-stat">25%</span>
+                <p>Streamlined AI workflows and integration techniques, reducing manual review time by 25% for automated text-processing tasks.</p>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-stat">20%</span>
+                <p>Evaluated and benchmarked multiple prompt structures and LLM configurations, helping reduce response generation time and token latency by 20%.</p>
+              </li>
+            </ul>
+
+            <div class="experience-actions">
+              <a
+                href="https://lnkd.in/p/dDWFpK8B"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                aria-label="View Vault Of Codes internship experience post on LinkedIn in a new tab"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                <span>View Internship Experience</span>
+                <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section section-education education-section" id="education" aria-labelledby="education-heading">
+      <div class="section-ambient ambient-education" aria-hidden="true">
+        <span class="amb-blob amb-blob-edu-1"></span>
+        <span class="amb-blob amb-blob-edu-2"></span>
+        <span class="float-shape shape-diamond shape-ed1"></span>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">EDUCATION</p>
+          <h2 id="education-heading" class="section-title">Academic Background</h2>
+        </div>
+
+        <article class="education-card reveal">
+          <div class="education-main">
+            <div class="education-icon" aria-hidden="true">
+              <svg class="icon"><use href="#icon-graduation"></use></svg>
+            </div>
+            <div class="education-info">
+              <span class="education-badge">Expected Graduation · May 2028</span>
+              <h3 class="education-degree">Bachelor of Technology (B.Tech) in Computer Science</h3>
+              <p class="education-school">Koneru Lakshmaiah Education Foundation</p>
+
+              <ul class="education-details">
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-map-pin"></use></svg>
+                  <span>Hyderabad</span>
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+                  <span>Specialization: AI-Driven Language Technologies</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="education-gpa" aria-label="Academic GPA 9.6">
+            <span class="gpa-label">GPA</span>
+            <span class="gpa-value">9.6</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section class="section section-certifications certifications-section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="section-ambient ambient-certs" aria-hidden="true">
+        <span class="amb-blob amb-blob-cert-1"></span>
+        <span class="amb-blob amb-blob-cert-2"></span>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">CERTIFICATIONS</p>
+          <h2 id="certifications-heading" class="section-title">Certifications &amp; Professional Learning</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card cert-tone-forest reveal" style="--card-index: 0;">
+            <div class="cert-top">
+              <div class="cert-icon icon-tone-forest" aria-hidden="true">
+                <svg class="icon"><use href="#icon-shield-check"></use></svg>
+              </div>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3 class="cert-title">Microsoft Certified: Azure AI Fundamentals (AI-900)</h3>
+            <p class="cert-issuer">Microsoft</p>
+            <div class="cert-footer">
+              <a
+                href="https://learn.microsoft.com/en-gb/users/dhanushp-4463/credentials/daefc5a7f5dc26b6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+                aria-label="View Microsoft Azure AI Fundamentals credential in a new tab"
+              >
+                <span>View Credential</span>
+                <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card cert-tone-gold reveal" style="--card-index: 1;">
+            <div class="cert-top">
+              <div class="cert-icon icon-tone-gold" aria-hidden="true">
+                <svg class="icon"><use href="#icon-award"></use></svg>
+              </div>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3 class="cert-title">AWS Certified Cloud Practitioner</h3>
+            <p class="cert-issuer">Amazon Web Services</p>
+            <div class="cert-footer">
+              <a
+                href="https://lnkd.in/p/dRstR6zm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+                aria-label="View AWS Certified Cloud Practitioner credential in a new tab"
+              >
+                <span>View Credential</span>
+                <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORKSHOPS SECTION ==================== -->
+    <section class="section section-workshops workshops-section" id="workshops" aria-labelledby="workshops-heading">
+      <div class="section-ambient ambient-workshops" aria-hidden="true">
+        <span class="amb-blob amb-blob-ws-1"></span>
+      </div>
+      <div class="container">
+        <div class="section-header section-header-compact reveal">
+          <p class="eyebrow">WORKSHOPS</p>
+          <h2 id="workshops-heading" class="section-title">Workshops &amp; Technical Exposure</h2>
+        </div>
+
+        <div class="workshops-grid">
+          <article class="workshop-card ws-tone-terracotta reveal" style="--card-index: 0;">
+            <div class="workshop-meta">
+              <div class="workshop-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-book"></use></svg>
+              </div>
+              <span class="workshop-date">November 2024</span>
+            </div>
+            <h3 class="workshop-title">Front-End Web Development</h3>
+            <p class="workshop-org">BITS-Pilani Hyderabad Institute</p>
+            <p class="workshop-desc">Attended a technical workshop focused on Front-End Web Development.</p>
+          </article>
+
+          <article class="workshop-card ws-tone-sage reveal" style="--card-index: 1;">
+            <div class="workshop-meta">
+              <div class="workshop-icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-sparkles"></use></svg>
+              </div>
+              <span class="workshop-date">September 2024</span>
+            </div>
+            <h3 class="workshop-title">Artificial Intelligence with Machine Learning</h3>
+            <p class="workshop-org">IIT-Hyderabad Institute</p>
+            <p class="workshop-desc">Attended a technical workshop focused on Artificial Intelligence and Machine Learning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BEYOND TECHNOLOGY SECTION ==================== -->
+    <section class="section section-beyond beyond-section" id="beyond" aria-labelledby="beyond-heading">
+      <div class="container">
+        <div class="beyond-card reveal">
+          <div class="beyond-intro">
+            <h2 id="beyond-heading" class="beyond-heading">Beyond Technology</h2>
+            <p class="beyond-sub">Curiosities and languages that shape how I learn and collaborate.</p>
+          </div>
+
+          <div class="beyond-columns">
+            <div class="beyond-group">
+              <h3 class="beyond-label">
+                <svg class="icon" aria-hidden="true"><use href="#icon-heart"></use></svg>
+                <span>Interests</span>
+              </h3>
+              <ul class="beyond-tags">
+                <li>Coding</li>
+                <li>Exploring AI Agents</li>
+                <li>Building Personal Projects</li>
+                <li>Learning Emerging Technologies in AI</li>
+              </ul>
+            </div>
+
+            <div class="beyond-group">
+              <h3 class="beyond-label">
+                <svg class="icon" aria-hidden="true"><use href="#icon-globe"></use></svg>
+                <span>Languages</span>
+              </h3>
+              <ul class="beyond-tags beyond-tags-sage">
+                <li>English</li>
+                <li>Telugu</li>
+                <li>Hindi</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section-contact contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-ambient ambient-contact" aria-hidden="true">
+        <span class="amb-blob amb-blob-ct-1"></span>
+        <span class="amb-blob amb-blob-ct-2"></span>
+        <span class="float-shape shape-ring shape-c1"></span>
+      </div>
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-ambient" aria-hidden="true">
+            <span class="contact-orb contact-orb-1"></span>
+            <span class="contact-orb contact-orb-2"></span>
+          </div>
+
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow-light">LET'S CONNECT</p>
+            <h2 id="contact-heading" class="contact-title">Have an Idea or Opportunity?</h2>
+            <p class="contact-desc">
+              I'm always interested in connecting with people, exploring new technologies, discussing software ideas, and discovering opportunities to learn and build meaningful solutions.
+            </p>
+
+            <div class="contact-details" aria-label="Direct contact information">
+              <div class="contact-detail-row">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-users"></use></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Name</span>
+                  <span class="detail-value">Paidi Dhanush</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-phone"></use></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <a href="tel:+919866548204" class="detail-value detail-link">+91 9866548204</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-row contact-detail-wide">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-mail"></use></svg>
+                </span>
+                <div class="detail-content">
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:dhanushpaidi9@gmail.com" class="detail-value detail-link">dhanushpaidi9@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-email="dhanushpaidi9@gmail.com"
+                  aria-label="Copy email address dhanushpaidi9@gmail.com"
+                >
+                  <svg class="icon copy-icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+                  <svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-detail-row contact-detail-wide">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-map-pin"></use></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Hyderabad, Telangana, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions-panel">
+            <a href="mailto:dhanushpaidi9@gmail.com" class="btn btn-accent btn-lg btn-block">
+              <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+              <span>Send an Email</span>
+              <svg class="icon icon-shift-right" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </a>
+
+            <a href="tel:+919866548204" class="btn btn-light-outline btn-lg btn-block">
+              <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+              <span>Call Me</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/dhanush-paidi-a587a6366/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-light-outline btn-lg btn-block"
+              aria-label="Connect with Paidi Dhanush on LinkedIn (opens in new tab)"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+              <span>Connect on LinkedIn</span>
+              <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+
+            <a
+              href="https://github.com/Dhanush3183"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-light-outline btn-lg btn-block"
+              aria-label="Explore Paidi Dhanush on GitHub (opens in new tab)"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+              <span>Explore My GitHub</span>
+              <svg class="icon icon-shift-diag" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-name">Paidi Dhanush<span class="brand-dot" aria-hidden="true">.</span></a>
+        <p class="footer-subtitle">AI &amp; Full-Stack Developer</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer social and contact links">
+        <a
+          href="https://www.linkedin.com/in/dhanush-paidi-a587a6366/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-btn"
+          aria-label="LinkedIn profile (opens in new tab)"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a
+          href="https://github.com/Dhanush3183"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-btn"
+          aria-label="GitHub profile (opens in new tab)"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+          <span>GitHub</span>
+        </a>
+        <a
+          href="mailto:dhanushpaidi9@gmail.com"
+          class="footer-btn"
+          aria-label="Send an email to Paidi Dhanush"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+          <span>Email</span>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Paidi Dhanush. All rights reserved.</p>
+        <a href="#home" class="footer-top-link">
+          <span>Back to Top</span>
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Scroll back to top"
+    hidden
+  >
+    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+    <span id="toast-message">Email copied to clipboard</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
